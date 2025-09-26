@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 4 demo</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <h1>Responsive Images</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Same image differant size</h2>
+            <!-- Placehold.co -->
+             <img
+             srcset="https://placehold.co/320 320w,
+                    https://placehold.co/640x400 640w,
+                    https://placehold.co/1024x600 1024w" 
+             sizes="(max-width: 320px) 320px,
+                    (max-width: 640px) 640px,
+                    (max-width: 1024px) 1024px"
+             src="https://placehold.co/640x400" 
+             alt="Placeholder">
+        </section>
+    </main>
+</body>
+</html>
